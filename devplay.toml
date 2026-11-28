@@ -1,0 +1,2 @@
+files = ["target/dist/stalker-x86_64-unknown-linux-musl"]
+command = ["target/dist/stalker-x86_64-unknown-linux-musl"]
